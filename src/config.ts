@@ -1,10 +1,10 @@
 export const siteConfig = {
-  name: "Ryan Fitzgerald",
-  title: "Senior Software Engineer",
-  description: "Portfolio website of Ryan Fitzgerald",
+  name: "Jordan Chang",
+  title: "ML Graduate Researcher",
+  description: "Portfolio website of Jordan Chang",
   accentColor: "#1d4ed8",
   social: {
-    email: "your-email@example.com",
+    email: "jordan@gmail.com",
     linkedin: "https://linkedin.com/in/yourprofile",
     twitter: "https://x.com/rfitzio",
     github: "https://github.com/RyanFitzgerald",
